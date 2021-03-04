@@ -9,4 +9,4 @@
 </body>
 </html>
 ```
-<p><a href="https://zh.wikipedia.org/wiki/Markdown/">VisitMarkdown 維基百科!</a></p>
+<p><a href="https://zh.wikipedia.org/wiki/Markdown">VisitMarkdown 維基百科!</a></p>
