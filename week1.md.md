@@ -14,6 +14,7 @@
 <h1>Markdown</h1>
 
 <p><a href="https://zh.wikipedia.org/wiki/Markdown/">Visit Markdown維基百科!</a></p>
+<syntaxhighlight lang="md">
 # 一级標題
 
 ## 二级標題
