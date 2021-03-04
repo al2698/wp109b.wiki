@@ -1,7 +1,7 @@
 <html>
 <body>
 
-<h1>HTML Links</h1>
+<h2>HTML Links</h2>
 
 <p><a href="https://www.w3schools.com/">Visit W3Schools.com!</a></p>
 
@@ -11,11 +11,11 @@
 <html>
 <body>
 
-<h1>Markdown</h1>
+<h2>Markdown</h2>
 
 <p><a href="https://zh.wikipedia.org/wiki/Markdown/">Visit Markdown維基百科!</a></p>
 
-<h1>Markdown語法</h1>
+<h2>Markdown語法</h2>
 
 <syntaxhighlight lang="md">
 <p># 一级標題
