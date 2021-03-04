@@ -96,33 +96,44 @@
 ```
 <h1>瀏覽器顯示效果</h1>
 
-```
-一級標題
-二級標題
-段落以空白行分隔。
+<h1>一级標題</h1>
 
-行末兩個空格
-產生斷行。
+<h2>二级標題</h2>
 
-文字屬性：斜體、 粗體、等寬字型Monospace。
+<p>段落以空白行分隔。</p>
 
-水平線：
+<p>行末兩個空格<br />
+產生斷行。</p>
 
-列表：
+<p>文本屬性<em>斜體</em>、
+<strong>粗體</strong>、<code>等寬字型Monospace</code>。</p>
 
-張三
-李四
-王二
-編號列表：
+<p>水平線：</p>
 
-不論
-三七
-二十一
-連結 頁面存檔備份，存於網際網路檔案館。
+<hr />
 
-icon
+<p>列表：</p>
 
-Markdown使用電子郵件用字元「>」來參照。
+<ul>
+<li>張三</li>
+<li>李四</li>
+<li>王二</li>
+</ul>
 
-行間HTML亦受支援。
-```
+<p>編號列表：</p>
+
+<ol>
+<li>不論</li>
+<li>三七</li>
+<li>二十一</li>
+</ol>
+
+<p><a href="http://example.com">連結</a>。</p>
+
+<p><img alt="圖" title="icon" src="Icon-pictures.png" /></p>
+
+<blockquote>
+<p>Markdown使用電郵用字元「&gt;」來引用。</p>
+</blockquote>
+
+<p>行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。</p>
