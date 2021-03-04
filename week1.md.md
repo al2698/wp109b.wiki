@@ -11,7 +11,7 @@
 ```
 <p><a href="https://zh.wikipedia.org/wiki/Markdown">VisitMarkdown 維基百科!</a></p>
 
-<h1>Markdown語法
+<h1>Markdown語法</h1>
 
 ```
 # 一级標題
@@ -49,7 +49,7 @@
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 ```
-<h1>由Markdown處理器產生的HTML
+<h1>由Markdown處理器產生的HTML</h1>
 ```
 <h1>一级標題</h1>
 
@@ -93,7 +93,7 @@
 
 <p>行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。</p>
 ```
-<h1>瀏覽器顯示效果
+<h1>瀏覽器顯示效果</h1>
 ```
 一級標題
 二級標題
