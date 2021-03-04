@@ -48,9 +48,9 @@
 > Markdown使用電郵用字元「>」來引用。
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
-
 ```
 <h1>由Markdown處理器產生的HTML</h1>
+
 ```
 <h1>一级標題</h1>
 
@@ -95,6 +95,7 @@
 <p>行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。</p>
 ```
 <h1>瀏覽器顯示效果</h1>
+
 ```
 一級標題
 二級標題
