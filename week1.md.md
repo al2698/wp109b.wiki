@@ -53,7 +53,7 @@
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 </syntaxhighlight>
-|
+
 
 </body>
 </html>
