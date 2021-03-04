@@ -16,6 +16,12 @@
 <p><a href="https://zh.wikipedia.org/wiki/Markdown/">Visit Markdown維基百科!</a></p>
 
 <h1>Markdown語法</h1>
+{|class="wikitable"
+! width="33%" | Markdown語法
+! width="34%" | 由Markdown處理器產生的HTML 
+! width="33%" | 瀏覽器顯示效果
+|-valign="top"
+|
 <p>
 一级標題
 <p>
