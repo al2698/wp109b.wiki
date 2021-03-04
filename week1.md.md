@@ -1,15 +1,15 @@
 <html>
 <body>
 
-<h2>HTML Links</h2>
+<p><h2>HTML Links</h2>
 
-<p><a href="https://www.w3schools.com/">Visit W3Schools.com!</a></p>
+<p><p><a href="https://www.w3schools.com/">Visit W3Schools.com!</a></p>
 
-</body>
-</html>
+<p></body>
+<p></html>
 
-<html>
-<body>
+<p><html>
+<p><body>
 
 <h2>Markdown</h2>
 
