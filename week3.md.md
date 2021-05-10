@@ -7,6 +7,7 @@ p {
 }
 ```
 <style> table th:first-of-type { width: 1000px; } </style>
+
 Selector           | Example    | Example description                            
 ---|---|---
 #id                | #firstname | <div style="width: 150pt">Selects the element with id="firstname"</div>
