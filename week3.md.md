@@ -7,7 +7,7 @@ p {
 }
 ```
 
-| Selector | Example | Example description                                      |
+| Selector           | Example    | Example description                             |
 |--------------------|------------|-------------------------------------------------|
 | #id                | #firstname | Selects the element with id="firstname"         |
 | .class             | .intro     | Selects all elements with class="intro"         |
