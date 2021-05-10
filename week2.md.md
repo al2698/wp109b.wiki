@@ -20,7 +20,7 @@
 * ```<sub>``` - Subscript text
 * ```<sup>``` - Superscript text
 
-[Using CSS](https://www.w3schools.com/html/html_css.asp)
-* <strong>Inline</strong> - by using the attribute inside HTML elementsstyle
-* <strong>Internal</strong> - by using a element in the section<style><head>
-* <strong>External</strong> - by using a element to link to an external CSS file<link>
+## [Using CSS](https://www.w3schools.com/html/html_css.asp)
+* **Inline** - by using the attribute inside HTML elementsstyle
+* **Internal** - by using a element in the section<style><head>
+* **External** - by using a element to link to an external CSS file<link>
