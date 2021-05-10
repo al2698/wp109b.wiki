@@ -9,7 +9,7 @@ p {
 
 Selector           | Example    | Example description                            
 ---|---|---
-#id                | #firstname | <div style="width: 150pt">Selects the element with id="firstname"</div>
+#id                | #firstname | /Selects the element with id="firstname"
 .class             | .intro     | Selects all elements with class="intro"        
 element.class      | p.intro    | Selects only <p> elements with class="intro"   
 \*                 | *          | Selects all elements                           
