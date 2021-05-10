@@ -21,6 +21,6 @@
 * ```<sup>``` - Superscript text
 
 ## [Using CSS](https://www.w3schools.com/html/html_css.asp)
-* **Inline** - by using the attribute inside HTML elementsstyle
-* **Internal** - by using a element in the section<style><head>
-* **External** - by using a element to link to an external CSS file<link>
+* **Inline** - by using the attribute inside HTML elements ```style```
+* **Internal** - by using a element in the section ```<style> <head>```
+* **External** - by using a element to link to an external CSS file ```<link>```
