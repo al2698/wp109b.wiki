@@ -137,6 +137,6 @@
 </blockquote>
 
 <p>行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。</p>
-```
-<h1>Git</h1>
+
+##Git
 [老師教學](https://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%8A%80%E8%83%BD/git.md)
