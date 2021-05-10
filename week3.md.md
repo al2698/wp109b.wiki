@@ -17,7 +17,7 @@ element            | p          | Selects all \<p> elements
 element,element,.. | div, p     | Selects all \<div> elements and all \<p> elements
 
 
-
+## [All CSS Combinator Selectors](https://www.w3schools.com/css/css_combinators.asp)
 Selector | Example | Example description
 ---|---|---
 element element   | div p   | Selects all <p> elements inside <div> elements
