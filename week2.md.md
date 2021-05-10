@@ -7,3 +7,14 @@
 * The ```style``` attribute is used to add styles to an element, such as color, font, size, and more
 * The ```lang``` attribute of the ```<html>``` tag declares the language of the Web page
 * The ```title``` attribute defines some extra information about an element
+
+* ```<b>``` - Bold text
+* ```<strong>``` - Important text
+* ```<i>``` - Italic text
+* ```<em>``` - Emphasized text
+* ```<mark>``` - Marked text
+* ```<small>``` - Smaller text
+* ```<del>``` - Deleted text
+* ```<ins>``` - Inserted text
+* ```<sub>``` - Subscript text
+* ```<sup>``` - Superscript text
