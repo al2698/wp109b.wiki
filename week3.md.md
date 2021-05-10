@@ -15,3 +15,12 @@ element.class      | p.intro    | Selects only \<p> elements with class="intro"
 \*                 | *          | Selects all elements
 element            | p          | Selects all \<p> elements
 element,element,.. | div, p     | Selects all \<div> elements and all \<p> elements
+
+
+
+Selector | Example | Example description
+---|---|---
+element element   | div p   | Selects all <p> elements inside <div> elements
+element>element	  | div > p | Selects all <p> elements where the parent is a <div> element
+element+element	  | div + p | Selects the first <p> element that are placed immediately after <div> elements
+element1~element2 | p ~ ul  | Selects every <ul> element that are preceded by a <p> element
