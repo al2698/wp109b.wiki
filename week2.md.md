@@ -7,6 +7,7 @@
 * The ```style``` attribute is used to add styles to an element, such as color, font, size, and more
 * The ```lang``` attribute of the ```<html>``` tag declares the language of the Web page
 * The ```title``` attribute defines some extra information about an element
+
 ## [HTML Formatting Elements](https://www.w3schools.com/html/html_formatting.asp)
 * ```<b>``` - Bold text
 * ```<strong>``` - Important text
@@ -18,3 +19,8 @@
 * ```<ins>``` - Inserted text
 * ```<sub>``` - Subscript text
 * ```<sup>``` - Superscript text
+
+[Using CSS](https://www.w3schools.com/html/html_css.asp)
+* <strong>Inline</strong> - by using the attribute inside HTML elementsstyle
+* Internal - by using a element in the section<style><head>
+* External - by using a element to link to an external CSS file<link>
