@@ -1,1 +1,1 @@
-* 連結可以使用任何 CSS 屬性（例如color、font-family、background等）來設置樣式。
+* 連結可以使用任何 CSS 屬性（例如```color```、```font-family```、```backgroundv等）來設置樣式。
