@@ -6,7 +6,8 @@ p {
   color: red;
 }
 ```
-<style> table th:first-of-type { width: 1000px; } </style>
+<html>
+<style> table th:first-of-type { width: 1000px; } </style></html>
 
 Selector           | Example    | Example description                            
 ---|---|---
