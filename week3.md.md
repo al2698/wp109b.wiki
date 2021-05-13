@@ -6,7 +6,7 @@ p {
   color: red;
 }
 ```
-[All CSS Simple Selectors](https://www.w3schools.com/css/css_selectors.asp)
+## [All CSS Simple Selectors](https://www.w3schools.com/css/css_selectors.asp)
 Selector           | Example    | Example description
 ---|---|---
 #id                | #firstname | Selects the element with id="firstname"
