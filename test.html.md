@@ -1,4 +1,5 @@
+<html>
 p {
   text-align: center;
   color: red;
-}
+}</html>
