@@ -65,6 +65,34 @@ a:active {
 ::first-letter | p::first-letter | Selects the first letter of every \<p> element
 ::first-line   | p::first-line   | Selects the first line of every \<p> element
 ::selection    | p::selection    | Selects the portion of an element that is selected by a user
+
+##The ::first-line Pseudo-element
+The ::first-line pseudo-element is used to add a special style to the first line of a text.
+The following example formats the first line of the text in all <p> elements:
+```css
+p::first-line {
+  color: #ff0000;
+  font-variant: small-caps;
+}
+```
+**Note:** The ```::first-line``` pseudo-element can only be applied to block-level elements.
+The following properties apply to the ```::first-line``` pseudo-element:
+
+*font properties
+*color properties
+*background properties
+*word-spacing
+*letter-spacing
+*text-decoration
+*vertical-align
+*vtext-transform
+*line-height
+*clear
+Notice the double colon notation - ```::first-line``` versus ```:first-line```
+The double colon replaced the single-colon notation for pseudo-elements in CSS3. This was an attempt from W3C to distinguish between **pseudo-classes** and **pseudo-elements**.
+The single-colon syntax was used for both pseudo-classes and pseudo-elements in CSS2 and CSS1.
+For backward compatibility, the single-colon syntax is acceptable for CSS2 and CSS1 pseudo-elements.
+
 ## [All CSS Pseudo Elements](https://www.w3schools.com/CSS/css_pseudo_elements.asp)
 **Selector** | **Example** | **Example description**
 ---|---|---
