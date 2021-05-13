@@ -1,3 +1,28 @@
+## Anchor Pseudo-classes
+Links can be displayed in different ways:
+```css
+/* unvisited link */
+a:link {
+  color: #FF0000;
+}
+
+/* visited link */
+a:visited {
+  color: #00FF00;
+}
+
+/* mouse over link */
+a:hover {
+  color: #FF00FF;
+}
+
+/* selected link */
+a:active {
+  color: #0000FF;
+}
+```
+**Note:** ```a:hover``` MUST come after ```a:link``` and a:visited in the CSS definition in order to be effective! ```a:active``` MUST come after ```a:hover``` in the CSS definition in order to be effective! Pseudo-class names are not case-sensitive.
+
 ## [All CSS Pseudo Classes](https://www.w3schools.com/css/css_pseudo_classes.asp)
 Selector | Example | Example description
 ---|---|---
