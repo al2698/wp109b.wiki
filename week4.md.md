@@ -24,7 +24,7 @@ a:active {
 **Note:** ```a:hover``` MUST come after ```a:link``` and a:visited in the CSS definition in order to be effective! ```a:active``` MUST come after ```a:hover``` in the CSS definition in order to be effective! Pseudo-class names are not case-sensitive.
 
 ## [All CSS Pseudo Classes](https://www.w3schools.com/css/css_pseudo_classes.asp)
-Selector | Example | Example description
+**Selector** | **Example** | **Example description**
 ---|---|---
 :active              | a:active              | Selects the active link
 :checked             | input:checked         | Selects every checked <input> element
@@ -58,10 +58,19 @@ Selector | Example | Example description
 :valid               | input:valid           | Selects all \<input> elements with a valid value
 :visited             | a:visited             | Selects all visited links
 ## [All CSS Pseudo Elements](https://www.w3schools.com/css/css_pseudo_classes.asp)
-Selector | Example | Example description
+**Selector** | **Example** | **Example description**
 ---|---|---
 ::after        | p::after        | Insert content after every \<p> element
 ::before       | p::before       | Insert content before every \<p> element
 ::first-letter | p::first-letter | Selects the first letter of every \<p> element
 ::first-line   | p::first-line   | Selects the first line of every \<p> element
 ::selection    | p::selection    | Selects the portion of an element that is selected by a user
+## [All CSS Pseudo Elements](https://www.w3schools.com/CSS/css_pseudo_elements.asp)
+**Selector** | **Example** | **Example description**
+---|---|---
+::after | p::after | Insert something after the content of each <p> element
+::before | p::before | Insert something before the content of each <p> element
+::first-letter | p::first-letter | Selects the first letter of each <p> element
+::first-line | p::first-line | Selects the first line of each <p> element
+::marker | ::marker | Selects the markers of list items
+::selection | p::selection | Selects the portion of an element that is selected by a user
