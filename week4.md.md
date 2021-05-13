@@ -78,16 +78,16 @@ p::first-line {
 **Note:** The ```::first-line``` pseudo-element can only be applied to block-level elements.
 The following properties apply to the ```::first-line``` pseudo-element:
 
-*font properties
-*color properties
-*background properties
-*word-spacing
-*letter-spacing
-*text-decoration
-*vertical-align
-*vtext-transform
-*line-height
-*clear
+* font properties
+* color properties
+* background properties
+* word-spacing
+* letter-spacing
+* text-decoration
+* vertical-align
+* vtext-transform
+* line-height
+* clear
 **Notice the double colon notation** - ```::first-line``` versus ```:first-line```
 The double colon replaced the single-colon notation for pseudo-elements in CSS3. This was an attempt from W3C to distinguish between **pseudo-classes** and **pseudo-elements**.
 The single-colon syntax was used for both pseudo-classes and pseudo-elements in CSS2 and CSS1.
