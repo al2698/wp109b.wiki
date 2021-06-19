@@ -28,16 +28,8 @@ Click me to display Date and Time.</button>
 ## 安裝Deno
 ```
 https://deno.land/manual/getting_started/installation?fbclid=IwAR0pzD5hFOP1Znday_-W5zauqSoZuPqafqVGydbooBRvkCy726kfU6udnNY
-
 ```
-```
-In HTML, JavaScript code is inserted between <script> and </script> tags.
 
-JavaScript function is a block of JavaScript code, that can be executed when "called" for.
-For example, a function can be called when an event occurs, like when the user clicks a button.
-
-Scripts can be placed in the <body>, or in the <head> section of an HTML page, or in both.
-```
 ## Output
 JavaScript can "display" data in different ways:
 
