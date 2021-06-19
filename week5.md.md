@@ -8,7 +8,7 @@ JavaScript can change
 JavaScript can hide HTML Elements
 JavaScript can show HTML Elements
 ```
-## My First JavaScript
+## First JavaScript
 ```js
 <!DOCTYPE html>
 <html>
@@ -26,6 +26,10 @@ Click me to display Date and Time.</button>
 </html> 
 ```
 ## 安裝Deno
+```
+https://deno.land/manual/getting_started/installation?fbclid=IwAR0pzD5hFOP1Znday_-W5zauqSoZuPqafqVGydbooBRvkCy726kfU6udnNY
+
+```
 ```
 In HTML, JavaScript code is inserted between <script> and </script> tags.
 
