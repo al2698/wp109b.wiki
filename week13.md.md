@@ -12,7 +12,7 @@
 window.requestAnimationFrame(callback);
 ```
 ## 參數
-**callback**
-\一個參數，指定在更新動畫以進行下一次重繪時要調用的函數。 回調有一個參數DOMHighResTimeStamp，它指示了requestAnimationFrame（）開始觸發回調時的當前時間（從performance.now（）返回的時間）。
-返回值
+**callback**  
+一個參數，指定在更新動畫以進行下一次重繪時要調用的函數。 回調有一個參數DOMHighResTimeStamp，它指示了requestAnimationFrame（）開始觸發回調時的當前時間（從performance.now（）返回的時間）。
+**返回值**  
 返回一個long整數值，即請求ID，用於唯一標識回調清單中的條目。 這是一個非零值，但您可能不會對其值做任何其他假設。 您可以向window.cancelAnimationFrame（）傳遞此值以取消刷新回調請求。
