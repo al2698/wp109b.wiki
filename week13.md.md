@@ -11,7 +11,7 @@
 ```js
 window.requestAnimationFrame(callback);
 ```
-參數
+## 參數
 callback
 一個參數，指定在更新動畫以進行下一次重繪時要調用的函數。 回調有一個參數DOMHighResTimeStamp，它指示了requestAnimationFrame（）開始觸發回調時的當前時間（從performance.now（）返回的時間）。
 返回值
