@@ -8,7 +8,7 @@ var x = location.hash;
 
 The result of x will be:
 ```js
->#part2
+#part2
 ```
 
 ## Include Modules
