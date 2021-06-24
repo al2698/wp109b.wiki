@@ -7,5 +7,4 @@ Return the anchor part of a URL. Assume that the current URL is http://www.examp
 >var x = location.hash;  
 
 The result of x will be:
-
 >#part2
