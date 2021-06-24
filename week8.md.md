@@ -1,4 +1,4 @@
-# JavaScript Objects
+# [JavaScript Objects](https://www.w3schools.com/js/js_object_definition.asp)
 In JavaScript, almost "everything" is an object.
 
 * Booleans can be objects (if defined with the `new` keyword)
