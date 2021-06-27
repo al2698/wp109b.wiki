@@ -6,7 +6,7 @@
 * [Tabs](https://www.w3schools.com/howto/howto_js_tabs.asp)
 * [Tab Headers](https://www.w3schools.com/howto/howto_js_tab_header.asp)
 * [Hover Tabs](https://www.w3schools.com/howto/howto_js_hover_tabs.asp)
-
+* [Top Navigation](https://www.w3schools.com/howto/howto_js_topnav.asp)
 
 這周基本在介紹排版功能和一些按鈕特效及選單，特殊功能在下方介紹
 
