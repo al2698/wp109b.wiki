@@ -1,4 +1,9 @@
-## [W3Schools How To](https://www.w3schools.com/howto/)
+# [W3Schools How To](https://www.w3schools.com/howto/)
+## Menus
+<html>
+<a target="_top" href="howto_css_icon_bar.asp" class="active">Icon Bar</a>
+<a target="_top" href="howto_css_menu_icon.asp">Menu Icon</a>
+</html>
 這周基本在介紹排版功能和一些按鈕特效及選單，特殊功能在下方介紹
 
 _好用小功能!_
