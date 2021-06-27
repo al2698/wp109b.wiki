@@ -1,8 +1,8 @@
 # [W3Schools How To](https://www.w3schools.com/howto/)
 ## Menus
-[Icon Bar](https://www.w3schools.com/howto/howto_css_icon_bar.asp)  
-[Menu Icon](https://www.w3schools.com/howto/howto_css_menu_icon.asp)  
-[Accordion](https://www.w3schools.com/howto/howto_js_accordion.asp)  
+* [Icon Bar](https://www.w3schools.com/howto/howto_css_icon_bar.asp)
+* [Menu Icon](https://www.w3schools.com/howto/howto_css_menu_icon.asp)
+* [Accordion](https://www.w3schools.com/howto/howto_js_accordion.asp)
 
 
 這周基本在介紹排版功能和一些按鈕特效及選單，特殊功能在下方介紹
